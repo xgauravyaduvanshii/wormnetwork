@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+downloads/
+temp_tunnel_key.pem
+.gemini/
