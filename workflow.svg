@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="100%" stop-color="#18181b" />
+    </linearGradient>
+
+    <!-- Component glow filters -->
+    <filter id="glowProxy" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="15" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="glowServer" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <!-- UI Box Gradients -->
+    <linearGradient id="clientGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+
+    <linearGradient id="controlGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+
+    <linearGradient id="edgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+
+    <!-- Tunnel Path Gradient -->
+    <linearGradient id="tunnelLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="50%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+
+    <!-- Arrow Marker -->
+    <marker id="arrowHead" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L0,8 L8,4 z" fill="#a1a1aa" />
+    </marker>
+    <marker id="arrowTunnel" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L0,8 L8,4 z" fill="#fbbf24" />
+    </marker>
+  </defs>
+
+  <!-- Base Dark Glass Pane -->
+  <rect width="900" height="400" fill="url(#bgGlow)" rx="20"/>
+  
+  <!-- Ambient Grid pattern -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#27272a" stroke-width="1"/>
+  </pattern>
+  <rect width="900" height="400" fill="url(#grid)" rx="20"/>
+
+  <text x="450" y="50" fill="#f4f4f5" font-family="'Inter', sans-serif" font-size="28" font-weight="800" text-anchor="middle" letter-spacing="2">WORMNETWORK ARCHITECTURE</text>
+  <text x="450" y="75" fill="#a1a1aa" font-family="'Inter', sans-serif" font-size="14" text-anchor="middle">Multi-Tier Data Tunneling & Execution Flow</text>
+
+  <!-- Tunnel Arc -->
+  <path d="M 170 140 Q 170 80 450 80 T 730 140" stroke="url(#tunnelLine)" stroke-width="6" fill="none" stroke-dasharray="10 6" marker-end="url(#arrowTunnel)" filter="url(#glowProxy)"/>
+  
+  <!-- Tunnel Label -->
+  <rect x="330" y="60" width="240" height="30" fill="#18181b" rx="10" stroke="#3f3f46" stroke-width="1" />
+  <text x="450" y="80" fill="#e0e7ff" font-family="monospace" font-size="12" font-weight="600" text-anchor="middle">SOCKS5 / SSH (Encrypted Stream)</text>
+
+  <!-- Client Box -->
+  <g transform="translate(70, 160)" filter="url(#glowServer)">
+    <rect width="200" height="130" rx="16" fill="url(#clientGrad)" fill-opacity="0.9" stroke="#818cf8" stroke-width="2"/>
+    <text x="100" y="45" fill="#ffffff" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Client Tier</text>
+    <rect x="20" y="60" width="160" height="30" rx="6" fill="#1e1b4b" fill-opacity="0.6"/>
+    <text x="100" y="80" fill="#c7d2fe" font-family="sans-serif" font-size="12" text-anchor="middle">React Desktop UI</text>
+    <rect x="20" y="95" width="160" height="25" rx="6" fill="#1e1b4b" fill-opacity="0.6"/>
+    <text x="100" y="112" fill="#818cf8" font-family="sans-serif" font-size="11" text-anchor="middle">Node Integration Daemon</text>
+  </g>
+
+  <!-- Auth API link -->
+  <path d="M 270 225 L 350 225" stroke="#71717a" stroke-width="2" stroke-dasharray="4" fill="none" marker-end="url(#arrowHead)"/>
+  <rect x="280" y="195" width="60" height="20" rx="4" fill="#27272a"/>
+  <text x="310" y="209" fill="#d4d4d8" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">Auth/API</text>
+
+  <!-- Control Box -->
+  <g transform="translate(350, 160)" filter="url(#glowServer)">
+    <rect width="200" height="130" rx="16" fill="url(#controlGrad)" fill-opacity="0.9" stroke="#34d399" stroke-width="2"/>
+    <text x="100" y="45" fill="#ffffff" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Control Core</text>
+    <rect x="20" y="60" width="160" height="30" rx="6" fill="#064e3b" fill-opacity="0.6"/>
+    <text x="100" y="80" fill="#a7f3d0" font-family="sans-serif" font-size="12" text-anchor="middle">Express / Node Backend</text>
+    <rect x="20" y="95" width="160" height="25" rx="6" fill="#064e3b" fill-opacity="0.6"/>
+    <text x="100" y="112" fill="#34d399" font-family="sans-serif" font-size="11" text-anchor="middle">SQLite Routing Engine</text>
+  </g>
+
+  <!-- Node Mapping Link -->
+  <path d="M 550 225 L 630 225" stroke="#71717a" stroke-width="2" stroke-dasharray="4" fill="none" marker-end="url(#arrowHead)"/>
+  <rect x="560" y="195" width="60" height="20" rx="4" fill="#27272a"/>
+  <text x="590" y="209" fill="#d4d4d8" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">Node Assign</text>
+
+  <!-- Edge Box -->
+  <g transform="translate(630, 160)" filter="url(#glowServer)">
+    <rect width="200" height="130" rx="16" fill="url(#edgeGrad)" fill-opacity="0.9" stroke="#fbbf24" stroke-width="2"/>
+    <text x="100" y="45" fill="#ffffff" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Edge Relays</text>
+    <rect x="20" y="60" width="160" height="30" rx="6" fill="#78350f" fill-opacity="0.6"/>
+    <text x="100" y="80" fill="#fde68a" font-family="sans-serif" font-size="12" text-anchor="middle">Cloud Box Infrastructure</text>
+    <rect x="20" y="95" width="160" height="25" rx="6" fill="#78350f" fill-opacity="0.6"/>
+    <text x="100" y="112" fill="#fbbf24" font-family="sans-serif" font-size="11" text-anchor="middle">SSH SOCKS Socket</text>
+  </g>
+
+</svg>
