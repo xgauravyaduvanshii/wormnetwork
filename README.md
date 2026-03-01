@@ -1,40 +1,98 @@
 <div align="center">
-  <img src="workflow.svg" alt="Wormnetwork Workflow diagram" width="800"/>
-  <h1>Wormnetwork</h1>
-  <p><strong>God-Level Network Booster & Multi-Threaded Download Accelerator</strong></p>
+  <img src="https://raw.githubusercontent.com/xgauravyaduvanshii/wormnetwork/main/workflow.svg" alt="Wormnetwork Neural Architecture" width="100%"/>
+  <br/>
   
-  [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-  [![Author](https://img.shields.io/badge/Author-xgauravyaduvanshii-blue)](https://github.com/xgauravyaduvanshii)
-  [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-black?logo=github)](https://github.com/xgauravyaduvanshii/wormnetwork)
+  # 🌐 Wormnetwork
+  **God-Level Network Booster & Multi-Threaded Download Accelerator**
+
+  <p align="center">
+    <a href="https://github.com/xgauravyaduvanshii/wormnetwork/stargazers"><img src="https://img.shields.io/github/stars/xgauravyaduvanshii/wormnetwork?style=for-the-badge&color=eab308" alt="Stars Badge"/></a>
+    <a href="https://github.com/xgauravyaduvanshii/wormnetwork/network/members"><img src="https://img.shields.io/github/forks/xgauravyaduvanshii/wormnetwork?style=for-the-badge&color=3b82f6" alt="Forks Badge"/></a>
+    <a href="https://github.com/xgauravyaduvanshii/wormnetwork/issues"><img src="https://img.shields.io/github/issues/xgauravyaduvanshii/wormnetwork?style=for-the-badge&color=ef4444" alt="Issues Badge"/></a>
+    <a href="https://github.com/xgauravyaduvanshii/wormnetwork/pulls"><img src="https://img.shields.io/github/issues-pr/xgauravyaduvanshii/wormnetwork?style=for-the-badge&color=10b981" alt="Pull Requests Badge"/></a>
+    <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge" alt="License Badge"/></a>
+  </p>
+  
+  <p align="center">
+    <i>Engineered to bypass global ISP constraints, routing your traffic through highly-encrypted, dynamic edge-relays natively over <b>React Desktop</b> interfaces.</i>
+  </p>
 </div>
 
 ---
 
-## 🚀 Overview
+## ✨ Features (Current & Live)
 
-**Wormnetwork** is a powerful, highly-optimized network tunneling and acceleration solution. It bypasses ISP throttling and routing bottlenecks by leveraging enterprise-grade edge servers (like AWS EC2, Hetzner, Google Cloud) as network relays. Wormnetwork establishes secure SOCKS5 proxies over SSH and features an integrated multi-threaded download accelerator to saturate your bandwidth!
+Wormnetwork is not your standard proxy. Utilizing deep Node.js child processes mapping to high-throughput SSH modules, the infrastructure delivers a seamless SOCKS5 encapsulation of web requests while maximizing raw bandwidth parsing chunks simultaneously.
 
-## ⚡ Features
+| Element | Description |
+| :--- | :--- |
+| **🚀 God-Speed Downloads** | Multi-threaded HTTP Range-Request splitting across custom `SocksProxyAgent` pipelines. |
+| **🔒 Encrypted Topology** | All requests are end-to-end encrypted mapping to `local -> EC2 -> Target`. |
+| **🖥 Native UI Desktop** | Beautifully crafted Tailwind-React component interfaces replacing dense CLIs. |
+| **📊 Flow Observability** | Raw Socket Server-Sent Events (SSE) stream your byte-chunk progressions directly into an animated tracker UI. |
+| **📁 Zero-Dependency Storage** | Escapes browser file-buffer constraints saving downloaded chunks natively. |
+| **🛡 Control Server Routing** | Global backend mapping nodes by availability & ping natively across SQLite structures. |
 
-- **God-Speed Downloads**: Split files into dozens of simultaneous threads directly over proxy pipelines.
-- **Secure Encrypted Tunnel**: All network traffic is routed via heavily encrypted SSH port-forwarding modules.
-- **Dynamic Edge Routing**: Automatically maps the user to the most optimal active edge node with lowest latency.
-- **Full GUI Ecosystem**: Desktop Client GUI and Admin Control Dashboard built entirely in React.
-- **Download Tracking**: Real-time SSE updates pushing native byte arrays to beautifully animated React Progress containers.
-- **Zero-Config File Saving**: Bypass browser constraints and save chunks natively on your hard disk out of the GUI interface.
+<br/>
 
-## 🛠️ Infrastructure Overview
-1. **Control Server**: Node.js & SQLite API to orchestrate users, server arrays, and token authentications.
-2. **Edge Nodes**: The fleet of active external cloud box IP addresses that traffic passes through.
-3. **Client Native Daemon**: Local Node.js layer for executing `ssh` processes, opening SOCKS proxy, and multiplexing HTTP byte chunks over custom sockets.
-4. **Client GUI**: Beautiful Tailwind UI mapped directly to the local daemon endpoints for ease of use.
+## 🔮 Coming Soon (Under Development)
 
-## 🤝 Contribution Workflow
+We are constantly pushing Wormnetwork to the limits. Here is what is mapped out for the upcoming quarters:
 
-Wormnetwork is open for contributions! For developers looking to contribute, please check out the [CONTRIBUTING.md](CONTRIBUTING.md) guide.
+- [ ] **Electron Packing:** Bundling the entire Client React UI alongside the isolated Node Daemon into a single `.exe` / `.dmg` installer.
+- [ ] **Multi-Box Swarming:** Downloading the same file utilizing *different* edge nodes simultaneously to shatter bandwidth soft-caps.
+- [ ] **UDP Forwarding Array:** Establishing pure UDP sockets to accelerate raw packet transmissions for VoIP and competitive gaming ecosystems.
+- [ ] **Traffic Visualization:** Graphical UI monitors mapped onto the Client Desktop tracking real-time ingress.
 
-**Author**: xgauravyaduvanshii  
-**Email**: xgauravyaduvanshii  
-**GitHub**: [https://github.com/xgauravyaduvanshii/wormnetwork](https://github.com/xgauravyaduvanshii/wormnetwork)
+## 🧠 Architectural Overview Details
 
-> Powered by cutting edge logic and highly-concurrent socket engineering.
+Wormnetwork employs completely isolated network routing layers.
+
+### 1. Multi-Threaded HTTP Splitting
+The engine dynamically parses file streams on up to 50 concurrent logical processors.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/xgauravyaduvanshii/wormnetwork/main/threads.svg" alt="Wormnetwork Threading Engine" width="80%"/>
+</div>
+<br/>
+
+### 2. Client Application Watchtower
+Provides beautifully visualized Server-Sent-Events (SSE) chunk progression arrays directly back to the User without lagging local node engines mapping across to SOCKS5 configurations dynamically.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/xgauravyaduvanshii/wormnetwork/main/client.svg" alt="Wormnetwork Client Visualizer" width="80%"/>
+</div>
+<br/>
+
+### 3. SQLite Core Node Flow
+Controls the authentication framework alongside mapping internal Edge boxes available securely without publishing root certificates over plaintext API endpoints.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/xgauravyaduvanshii/wormnetwork/main/database.svg" alt="Wormnetwork SQLite Core Schema" width="80%"/>
+</div>
+
+---
+
+## 💻 Local Setup Runtime
+
+To start contributing or bootstrapping the Wormnetwork logic:
+
+**Terminal 1 (Admin Core):**
+```bash
+./start.sh
+```
+> Spawns Backend Express on Port `4000` & Admin Panel on Port `5173`. Uses default test seeds `testuser` `user123`.
+
+**Terminal 2 (Native Client):**
+```bash
+./start-client.sh
+```
+> Spawns Local Desktop Daemon on Port `3001` & Client Desktop Dashboard on Port `3000`. Link an EC2 server in your SQL dashboard and boot up the Engine.
+
+<br>
+
+## 🤝 Open Source Contribution
+
+Wormnetwork was built to scale open topologies. To contribute code, please follow modern ES6 semantics, isolate functional React states, and observe the standard branch-checkout workflow. Review [CONTRIBUTING.md](CONTRIBUTING.md) for full pull-request routing logic.
+
+Built by **xgauravyaduvanshii** <br>
+📧 Email contact: `xgauravyaduvanshii@gmail.com`
+
+*MIT Licensed. Use responsibily.*

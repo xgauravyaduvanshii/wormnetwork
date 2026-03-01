@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400">
+  <defs>
+    <linearGradient id="bgGlowTh" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <marker id="arrowTh" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L6,3 z" fill="#818cf8" />
+    </marker>
+  </defs>
+
+  <rect width="900" height="400" fill="url(#bgGlowTh)" rx="20"/>
+
+  <text x="450" y="50" fill="#f4f4f5" font-family="'Inter', sans-serif" font-size="28" font-weight="bold" text-anchor="middle" letter-spacing="2">MULTI-THREADED CHUNK SOLVER</text>
+
+  <!-- Source File -->
+  <g transform="translate(700, 150)">
+    <rect width="120" height="150" rx="8" fill="#312e81" stroke="#4f46e5" stroke-width="2"/>
+    <text x="60" y="75" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle">10GB File</text>
+    <text x="60" y="95" fill="#a5b4fc" font-family="sans-serif" font-size="12" text-anchor="middle">(Remote Server)</text>
+  </g>
+
+  <!-- Client Disk -->
+  <g transform="translate(80, 150)">
+    <rect width="120" height="150" rx="8" fill="#312e81" stroke="#4f46e5" stroke-width="2"/>
+    <text x="60" y="75" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle">Local Disk</text>
+    <text x="60" y="95" fill="#a5b4fc" font-family="sans-serif" font-size="12" text-anchor="middle">(Compiled)</text>
+  </g>
+
+  <!-- Threads Array -->
+  <g transform="translate(350, 100)">
+    <!-- Thread 1 -->
+    <rect y="0" width="200" height="30" rx="4" fill="#4f46e5"/>
+    <text x="100" y="20" fill="#ffffff" font-family="monospace" font-size="12" text-anchor="middle">Thread 1: Bytes 0-2GB</text>
+    
+    <!-- Thread 2 -->
+    <rect y="45" width="200" height="30" rx="4" fill="#4f46e5"/>
+    <text x="100" y="65" fill="#ffffff" font-family="monospace" font-size="12" text-anchor="middle">Thread 2: Bytes 2GB-4GB</text>
+    
+    <!-- Thread 3 -->
+    <rect y="90" width="200" height="30" rx="4" fill="#4f46e5"/>
+    <text x="100" y="110" fill="#ffffff" font-family="monospace" font-size="12" text-anchor="middle">Thread 3: Bytes 4GB-6GB</text>
+    
+    <!-- Thread 4 -->
+    <rect y="135" width="200" height="30" rx="4" fill="#4f46e5"/>
+    <text x="100" y="155" fill="#ffffff" font-family="monospace" font-size="12" text-anchor="middle">Thread 4: Bytes 6GB-8GB</text>
+    
+    <!-- Thread n -->
+    <rect y="180" width="200" height="30" rx="4" fill="#3730a3"/>
+    <text x="100" y="200" fill="#a5b4fc" font-family="monospace" font-size="12" text-anchor="middle">Thread N... (Up to 50x)</text>
+  </g>
+
+  <!-- Flow Lines Source -> Threads -->
+  <path d="M 690 225 L 560 115" stroke="#818cf8" stroke-width="2" fill="none" marker-end="url(#arrowTh)"/>
+  <path d="M 690 225 L 560 160" stroke="#818cf8" stroke-width="2" fill="none" marker-end="url(#arrowTh)"/>
+  <path d="M 690 225 L 560 205" stroke="#818cf8" stroke-width="2" fill="none" marker-end="url(#arrowTh)"/>
+  <path d="M 690 225 L 560 250" stroke="#818cf8" stroke-width="2" fill="none" marker-end="url(#arrowTh)"/>
+
+  <!-- Flow Lines Threads -> Client -->
+  <path d="M 340 115 L 210 225" stroke="#10b981" stroke-width="3" fill="none" marker-end="url(#arrowTh)"/>
+  <path d="M 340 160 L 210 225" stroke="#10b981" stroke-width="3" fill="none" marker-end="url(#arrowTh)"/>
+  <path d="M 340 205 L 210 225" stroke="#10b981" stroke-width="3" fill="none" marker-end="url(#arrowTh)"/>
+  <path d="M 340 250 L 210 225" stroke="#10b981" stroke-width="3" fill="none" marker-end="url(#arrowTh)"/>
+
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400">
+  <defs>
+    <linearGradient id="bgGlowCl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="400" fill="url(#bgGlowCl)" rx="20"/>
+
+  <text x="450" y="60" fill="#f4f4f5" font-family="'Inter', sans-serif" font-size="28" font-weight="bold" text-anchor="middle" letter-spacing="2">CLIENT DESKTOP OBSERVER</text>
+
+  <!-- Laptop Frame -->
+  <rect x="250" y="100" width="400" height="240" rx="10" fill="#27272a" stroke="#3f3f46" stroke-width="4"/>
+  <rect x="230" y="340" width="440" height="15" rx="5" fill="#3f3f46"/>
+  
+  <!-- Screen Content -->
+  <rect x="260" y="110" width="380" height="220" rx="4" fill="#09090b"/>
+  
+  <!-- Network Monitor -->
+  <rect x="280" y="130" width="160" height="80" rx="6" fill="#18181b" stroke="#059669" stroke-width="2"/>
+  <text x="360" y="155" fill="#34d399" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">Proxy Active</text>
+  <text x="360" y="175" fill="#a1a1aa" font-family="monospace" font-size="10" text-anchor="middle">Ping: 14ms</text>
+  <text x="360" y="195" fill="#a1a1aa" font-family="monospace" font-size="10" text-anchor="middle">Local Socket: 1080</text>
+
+  <!-- Downloader Panel -->
+  <rect x="460" y="130" width="160" height="180" rx="6" fill="#18181b" stroke="#4f46e5" stroke-width="2"/>
+  <text x="540" y="155" fill="#c7d2fe" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Turbo Download</text>
+  
+  <!-- Prog Bars -->
+  <rect x="470" y="180" width="140" height="15" rx="4" fill="#312e81"/>
+  <rect x="470" y="180" width="80" height="15" rx="4" fill="#818cf8"/>
+  <text x="540" y="192" fill="#ffffff" font-family="monospace" font-size="8" text-anchor="middle">57.00%</text>
+
+  <rect x="470" y="210" width="140" height="15" rx="4" fill="#312e81"/>
+  <rect x="470" y="210" width="140" height="15" rx="4" fill="#10b981"/>
+  <text x="540" y="222" fill="#ffffff" font-family="monospace" font-size="8" text-anchor="middle">DONE - SAVE FILE</text>
+
+  <rect x="470" y="240" width="140" height="15" rx="4" fill="#312e81"/>
+  <rect x="470" y="240" width="30" height="15" rx="4" fill="#818cf8"/>
+  <text x="540" y="252" fill="#ffffff" font-family="monospace" font-size="8" text-anchor="middle">21.00%</text>
+
+</svg>

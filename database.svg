@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400">
+  <defs>
+    <linearGradient id="bgGlowDb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#052e16" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+
+    <marker id="arrowRel" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L0,8 L8,4 z" fill="#10b981" />
+    </marker>
+  </defs>
+
+  <rect width="900" height="400" fill="url(#bgGlowDb)" rx="20"/>
+  
+  <pattern id="gridDb" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#064e3b" stroke-width="0.5"/>
+  </pattern>
+  <rect width="900" height="400" fill="url(#gridDb)" rx="20"/>
+
+  <text x="450" y="50" fill="#f4f4f5" font-family="'Inter', sans-serif" font-size="28" font-weight="bold" text-anchor="middle" letter-spacing="2">SQLITE ROUTING SCHEMA</text>
+
+  <!-- Users Table -->
+  <g transform="translate(100, 100)">
+    <rect width="200" height="150" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
+    <rect width="200" height="40" rx="8" fill="url(#headerGrad)"/>
+    <text x="100" y="25" fill="#022c22" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle">USERS</text>
+    
+    <text x="20" y="65" fill="#a7f3d0" font-family="monospace" font-size="12">id (PK)</text>
+    <text x="20" y="85" fill="#e2e8f0" font-family="monospace" font-size="12">username</text>
+    <text x="20" y="105" fill="#e2e8f0" font-family="monospace" font-size="12">password_hash</text>
+    <text x="20" y="125" fill="#e2e8f0" font-family="monospace" font-size="12">data_limit_gb</text>
+  </g>
+
+  <!-- Tunnel Logs Table -->
+  <g transform="translate(400, 220)">
+    <rect width="250" height="140" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
+    <rect width="250" height="40" rx="8" fill="url(#headerGrad)"/>
+    <text x="125" y="25" fill="#022c22" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle">TUNNEL_LOGS</text>
+    
+    <text x="20" y="65" fill="#a7f3d0" font-family="monospace" font-size="12">id (PK)</text>
+    <text x="20" y="85" fill="#fbbf24" font-family="monospace" font-size="12">user_id (FK)</text>
+    <text x="20" y="105" fill="#fbbf24" font-family="monospace" font-size="12">server_id (FK)</text>
+    <text x="20" y="125" fill="#e2e8f0" font-family="monospace" font-size="12">bytes_transferred</text>
+  </g>
+
+  <!-- Servers Table -->
+  <g transform="translate(650, 80)">
+    <rect width="200" height="170" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
+    <rect width="200" height="40" rx="8" fill="url(#headerGrad)"/>
+    <text x="100" y="25" fill="#022c22" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle">SERVERS</text>
+    
+    <text x="20" y="65" fill="#a7f3d0" font-family="monospace" font-size="12">id (PK)</text>
+    <text x="20" y="85" fill="#e2e8f0" font-family="monospace" font-size="12">ip_address</text>
+    <text x="20" y="105" fill="#e2e8f0" font-family="monospace" font-size="12">ssh_port</text>
+    <text x="20" y="125" fill="#e2e8f0" font-family="monospace" font-size="12">ssh_private_key</text>
+    <text x="20" y="145" fill="#e2e8f0" font-family="monospace" font-size="12">current_load</text>
+  </g>
+
+  <!-- Relations -->
+  <path d="M 200 250 L 200 290 L 400 290" stroke="#10b981" stroke-width="3" fill="none" marker-end="url(#arrowRel)"/>
+  <path d="M 750 250 L 750 290 L 650 290" stroke="#10b981" stroke-width="3" fill="none" marker-end="url(#arrowRel)"/>
+
+</svg>
