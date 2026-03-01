@@ -1,16 +1,15 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/xgauravyaduvanshii/wormnetwork/main/workflow.svg" alt="Wormnetwork Neural Architecture" width="100%"/>
-  <br/>
+  <img src="https://raw.githubusercontent.com/xgauravyaduvanshii/wormnetwork/main/logo.svg" alt="Wormnetwork Neural Architecture" width="100%"/>
+  <br/><br/>
   
-  # 🌐 Wormnetwork
-  **God-Level Network Booster & Multi-Threaded Download Accelerator**
-
+  <h1> <span style="color:#e0e7ff">God-Level</span> <span style="color:#818cf8">Network Booster</span> &amp; Multi-Threaded Download Accelerator</h1>
+  
   <p align="center">
-    <a href="https://github.com/xgauravyaduvanshii/wormnetwork/stargazers"><img src="https://img.shields.io/github/stars/xgauravyaduvanshii/wormnetwork?style=for-the-badge&color=eab308" alt="Stars Badge"/></a>
-    <a href="https://github.com/xgauravyaduvanshii/wormnetwork/network/members"><img src="https://img.shields.io/github/forks/xgauravyaduvanshii/wormnetwork?style=for-the-badge&color=3b82f6" alt="Forks Badge"/></a>
-    <a href="https://github.com/xgauravyaduvanshii/wormnetwork/issues"><img src="https://img.shields.io/github/issues/xgauravyaduvanshii/wormnetwork?style=for-the-badge&color=ef4444" alt="Issues Badge"/></a>
-    <a href="https://github.com/xgauravyaduvanshii/wormnetwork/pulls"><img src="https://img.shields.io/github/issues-pr/xgauravyaduvanshii/wormnetwork?style=for-the-badge&color=10b981" alt="Pull Requests Badge"/></a>
-    <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge" alt="License Badge"/></a>
+    <a href="https://github.com/xgauravyaduvanshii/wormnetwork/stargazers"><img src="https://img.shields.io/github/stars/xgauravyaduvanshii/wormnetwork?style=for-the-badge&color=fbbf24&logoColor=black&labelColor=1e1b4b" alt="Stars Badge"/></a>
+    <a href="https://github.com/xgauravyaduvanshii/wormnetwork/network/members"><img src="https://img.shields.io/github/forks/xgauravyaduvanshii/wormnetwork?style=for-the-badge&color=818cf8&labelColor=1e1b4b" alt="Forks Badge"/></a>
+    <a href="https://github.com/xgauravyaduvanshii/wormnetwork/issues"><img src="https://img.shields.io/github/issues/xgauravyaduvanshii/wormnetwork?style=for-the-badge&color=f43f5e&labelColor=1e1b4b" alt="Issues Badge"/></a>
+    <a href="https://github.com/xgauravyaduvanshii/wormnetwork/pulls"><img src="https://img.shields.io/github/issues-pr/xgauravyaduvanshii/wormnetwork?style=for-the-badge&color=10b981&labelColor=1e1b4b" alt="Pull Requests Badge"/></a>
+    <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-a855f7?style=for-the-badge&labelColor=1e1b4b" alt="License Badge"/></a>
   </p>
   
   <p align="center">
@@ -19,6 +18,12 @@
 </div>
 
 ---
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/xgauravyaduvanshii/wormnetwork/main/workflow.svg" alt="Wormnetwork Data Flow" width="90%"/>
+</div>
+
+<br/>
 
 ## ✨ Features (Current & Live)
 
@@ -46,7 +51,9 @@ We are constantly pushing Wormnetwork to the limits. Here is what is mapped out 
 
 ## 🧠 Architectural Overview Details
 
-Wormnetwork employs completely isolated network routing layers.
+Wormnetwork employs completely isolated network routing layers. Explore the component ecosystems by viewing their localized `README` logic beneath:
+- 🔵 **[`/client`](/client/README.md)** & **[`/client-ui`](/client-ui/README.md)** : The Local Desktop Interface mapping raw SOCKS sockets.
+- 🟢 **[`/backend`](/backend/README.md)** & **[`/admin-panel`](/admin-panel/README.md)** : The centralized Control Core distributing EC2 mapping assignments.
 
 ### 1. Multi-Threaded HTTP Splitting
 The engine dynamically parses file streams on up to 50 concurrent logical processors.

@@ -1,16 +1,34 @@
-# React + Vite
+<div align="center">
+  <img src="https://raw.githubusercontent.com/xgauravyaduvanshii/wormnetwork/main/database.svg" alt="Admin Panel Console" width="100%"/>
+  <br/>
+  <h1>🛡 Wormnetwork: Command Center</h1>
+</div>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> The central Vite React Dashboard controlling Edge Node allocation.
 
-Currently, two official plugins are available:
+## 🎛 Overview
+The `admin-panel` directory serves as the visual Command Core for managing the underlying SQLite state matrices hosted on the `backend`. 
+It grants administrators total control over deploying new SOCKS5 Edge Nodes (AWS EC2, Hetzner, GCP), provisioning Data limits for Client auth tokens, and viewing live tunnel executions.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🧱 Technical Stack
+- **Vite & React 18**: High performance virtual DOM rendering.
+- **Tailwind CSS**: Custom Dark Mode components matching the Wormnetwork aesthetic. 
+- **Axios Networking**: Communicates exclusively via CORS proxies to the Node.js `Control Core`.
+- **Lucide Icons**: Crisp dynamic SVG vector implementations (`lucide-react`).
 
-## React Compiler
+## 🚀 Deployment Runtime
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**1. Install Modules**
+```bash
+npm install
+```
 
-## Expanding the ESLint configuration
+**2. Mount Dashboard locally**
+```bash
+npm run dev -- --host
+```
+The Command Center will boot securely onto `http://localhost:5173`. 
+> Note: Ensure the `backend` Node mapping service is running concurrently on port `4000` for authentication hooks to fire successfully.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+*Command Core logic built exclusively for Wormnetwork ecosystems.*

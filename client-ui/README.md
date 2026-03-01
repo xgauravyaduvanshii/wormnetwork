@@ -1,16 +1,39 @@
-# React + Vite
+<div align="center">
+  <img src="https://raw.githubusercontent.com/xgauravyaduvanshii/wormnetwork/main/client.svg" alt="Client Watchtower Interface" width="100%"/>
+  <br/>
+  <h1>🎨 Wormnetwork: Graphic Desktop Base</h1>
+</div>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> The absolute beautiful front-end rendering proxy arrays.
 
-Currently, two official plugins are available:
+## 📱 Overview
+The `client-ui` directory acts as the visual dashboard that the active user interacts with directly natively on their machine.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Built with bleeding-edge stack primitives:
+- **Vite Setup**: Hot Module compiling engine enabling rapid deployment and ultra-lean runtime builds.
+- **Tailwind CSS**: A massive utilization of Glassmorphism, Neon glow gradients, and raw CSS animations to make SOCKS networking look incredible.
+- **React Hooks**: Orchestrating HTTP states connecting via CORS strictly to the companion `client` integration daemon.
 
-## React Compiler
+## 📊 Live Monitoring 
+We completely abandoned traditional CLI networking layouts. The Desktop environment utilizes generic javascript `EventSource` listening streams subscribing seamlessly to Daemon endpoints. 
+This allows visual `div` widths to animate natively matching downloaded byte sizes precisely mapped against `Content-Length` headers—without dropping application frame rates. 
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+We also natively hot-bind finished Download Tasks into functional `Anchor` references bypassing the restrictive desktop "File Explorer". 
 
-## Expanding the ESLint configuration
+## 🚀 Front-End Deployment 
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Usually spawned dynamically within the central shell script, however you can mount it identically for visual development.
+
+**1. Build Dependencies**
+```bash
+npm install
+```
+
+**2. Host React Engine**
+```bash
+npm run dev -- --host
+```
+Launches GUI interface onto your web frame at `http://localhost:3000`.
+
+---
+*Powered by React. Animated via Tailwind. Packaged inside Wormnetwork.*
